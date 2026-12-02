@@ -1,4 +1,4 @@
-# Public_Portfolio
+# Public Portfolio
 <sub> A Repository meant for Personal works categorized </sub>
 
 
