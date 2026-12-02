@@ -29,6 +29,10 @@ Browse the table of contents below to jump to a section.
 | `Product Design and IT Consulting/` | Consulting work and case studies |
 | … | … |
 
+## Updates
+
+The updates are not done at fixed intervals, all projects when completed at the discretion of the owner @veridian87 will be posted when available on an ongoing basis.
+
 ## License 
 
 All work is available under [MIT](./LICENSE). Use freely for personal development only.
